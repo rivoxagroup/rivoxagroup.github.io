@@ -1,11 +1,17 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.orkanews.com",
       "sha256_cert_fingerprints": [
-        "22:15:80:F2:D7:A9:18:BA:41:E0:F1:17:96:74:2B:1A:87:65:C1:EF:38:D1:F6:B5:FC:6D:D4:3C:46:CD:D6:5E"
+        "22:15:80:F2:D7:A9:18:BA:41:E0:F1:17:96:74:2B:1A:87:65:C1:EF:38:D1:F6:B5:FC:6D:D4:3C:46:CD:D6:5E",
+        "9A:59:77:5A:11:5B:C8:C7:12:B0:0A:4E:00:E3:78:31:FF:61:46:77:AB:59:F5:FD:B8:68:05:C7:37:BF:49:37",
+        "BA:9C:2F:61:AA:25:FC:7B:EC:08:1A:40:7F:56:76:C9:DD:A2:D8:D0:E4:7D:84:9D:EB:55:56:E7:BF:28:83:C1",
+        "7E:52:F4:7C:58:6C:13:EA:A2:5E:97:78:D7:89:5F:A9:A7:9D:7F:0A:90:16:39:4F:64:DA:4D:91:DC:31:88:4D"
       ]
     }
   }
