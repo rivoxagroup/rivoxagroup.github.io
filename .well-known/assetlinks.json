@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.orkanews.com",
+      "sha256_cert_fingerprints": [
+        "22:15:80:F2:D7:A9:18:BA:41:E0:F1:17:96:74:2B:1A:87:65:C1:EF:38:D1:F6:B5:FC:6D:D4:3C:46:CD:D6:5E"
+      ]
+    }
+  }
+]
